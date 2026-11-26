@@ -1,4 +1,16 @@
 <resources>
     <string name="app_name">taskui</string>
+    <string name="mark_as_urgent">Mark as urgent</string>
+    <string name="message_sender">Message Sender</string>
+    <string name="write_a_message">Write a message</string>
+    <string name="it_will_be_shown_on_the_next_screen">It will be shown on the next screen</string>
+    <string name="type_your_message_here">Type your message here...</string>
+    <string name="send_to">Send to</string>
+    <string name="send_to_next_screen">Send to next screen</string>
+    <string name="open_website">Open Website</string>
+    <string name="open_camera">Open Camera</string>
+    <string name="open_image">Open Image</string>
+    <string name="todo">TODO</string>
+
     <style name="reminder">Reminder</style>
 </resources>

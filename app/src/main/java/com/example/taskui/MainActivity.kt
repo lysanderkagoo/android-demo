@@ -9,13 +9,8 @@ import android.widget.Button
 import android.widget.Spinner
 import com.google.android.material.textfield.TextInputEditText
 import android.content.Intent
-import android.app.AlertDialog
-import android.content.pm.PackageManager
-import android.net.Uri
-import android.widget.Toast
 import android.provider.MediaStore
 import com.google.android.material.button.MaterialButton
-import androidx.core.net.toUri
 
 
 class MainActivity : AppCompatActivity() {
@@ -23,7 +18,7 @@ class MainActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContentView(R.layout.activity_main)
-        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets ->
+        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { _, insets ->
             val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
             insets
         }
